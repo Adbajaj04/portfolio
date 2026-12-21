@@ -3,18 +3,66 @@ const experiences = [
   {
     subject: "Vacuum System Redesign",
     role: "Project Manager",
-    dates: "August 2026 — Present",
+    dates: "August 2026 — December 2026",
     description:
-      "Leading a team of 6 engineering students to dissect, redesign, and improve a commercially designed vacuum cleaner.",
+      "Led a team of 6 engineering students to redesign the impeller of a commercial handheld vacuum, increasing Air Watts by 31.4% at an estimated added cost of $0.02 per unit.",
     achievements: [
-      "Directing multi-system design efforts including suction performance, energy efficiency, thermal management, power consumption, and sustainability at minimum manufacturing cost.",
-      "Coordinating team members, establishing project priorities, delegating responsibilities, tracking progress, and integrating individual design efforts into a final system deliverable.",
+      "Proposed the impeller as the redesign focus after evaluating the battery, airflow channels, and impeller against project constraints and performance impact.",
+      "Designed and built a custom PVC test bench with a pressure gauge and anemometer to compare the original 9-blade impeller against 4 3D-printed variations.",
+      "Analyzed tooling, material, and assembly impacts for a 500,000-unit production run, confirming that the final 12-blade design required no changes to the assembly process.",
+      "Coordinated team members, established project priorities, delegated responsibilities, and integrated individual design efforts into a final system deliverable.",
     ],
     technologies: [
-      "Python",
       "SolidWorks",
+      "3D-printing",
+      "PETG",
+      "Test Bench Design",
+      "Design for Assembly",
+      "Python",
       "Microsoft Office",
       "Wiring",
+      "Soldering",
+    ],
+  },
+  {
+    subject: "Powered Knee Exoskeleton (ExoBrace)",
+    role: "Controls Lead",
+    dates: "August 2026 — December 2026",
+    description:
+      "Designed the controller for a powered knee exoskeleton concept that helps people with limited knee strength walk, as part of a team of 4.",
+    achievements: [
+      "Designed a phase-scheduled impedance controller that adjusts joint stiffness and resting angle across stance, swing, and sitting.",
+      "Developed a gait phase estimation approach using knee encoder and thigh IMU data to provide high stiffness in stance and low resistance in swing.",
+      "Incorporated virtual walls at 0° and 115° and a 40.4 N·m torque limit to guard against hyperextension and excessive torque, even if gait phase is misclassified.",
+      "Collaborated with teammates to translate gait data and FDA Class II device considerations into design inputs, actuator selection, and a CAD model.",
+    ],
+    technologies: [
+      "Impedance Control",
+      "Biomechanics",
+      "Actuator Selection",
+      "SolidWorks",
+      "Medical Device Design Controls",
+    ],
+  },
+  {
+    subject: "Autonomous IoT Laser Turret",
+    role: "Mechatronics Systems Engineer, Team of 2",
+    dates: "August 2026 — December 2026",
+    description:
+      "Built a wireless, autonomous pan-tilt laser turret in a two-person team, hitting 8 targets and tying for 4th of 16 in a competition where most teams had 4 to 5 members.",
+    achievements: [
+      "Designed and hand-soldered a custom two-layer PCB integrating an ESP32-C3, shift register, motor driver, and MOSFET laser switch, progressing from breadboard to final build over 4 hardware iterations.",
+      "Programmed modular MicroPython firmware for coordinated two-axis stepper control, automated targeting from online coordinates, and remote operation through an MQTT-connected web dashboard.",
+      "Diagnosed 1–2° of gearbox backlash through repeatability testing and compensated in software by finishing every absolute move in the same direction.",
+    ],
+    technologies: [
+      "ESP32",
+      "MicroPython",
+      "MQTT",
+      "KiCad",
+      "PCB Design",
+      "Stepper Motor Control",
+      "3D-printing",
       "Soldering",
     ],
   },
@@ -47,7 +95,7 @@ const experiences = [
     description:
       "Programmed navigation in Arduino IDE which utilized force sensors to accurately identify the weight and material properties of cubic matter.",
     achievements: [
-      "Calculated and specced out motors for optimal traction, powder, and speed of an autonomous vehicle.",
+      "Calculated and specced out motors for optimal traction, power, and speed of an autonomous vehicle.",
       "Corrected motor and Arduino board interfacing to sync Aruco marker tracing and streamline navigation process to under 5 minutes.",
 	  ],
     technologies: [
@@ -145,4 +193,3 @@ const experiences = [
     ))}
   </div>
 </section>
-	

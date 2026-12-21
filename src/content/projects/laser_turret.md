@@ -28,7 +28,7 @@ The final project for ENME441 at the University of Maryland was a competition: b
 
 There were two of us. Most teams had four or five people. We built everything ourselves: the electronics, a custom PCB, 3D-printed parts, the embedded code and a web dashboard. We went through four hardware iterations in the process. On competition day the turret **hit 8 targets** and we **tied for 4th place out of 16 teams**.
 
-**Team:** Me and [Teammate], a team of two.
+**Team:** Me and Diane Enyi, a team of two.
 
 ## The Challenge
 
